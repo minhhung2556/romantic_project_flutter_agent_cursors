@@ -1,0 +1,18 @@
+name: flutter_agent_cursors
+description: Animated cursors of many AI agents moving over your UI, with labels, status badges, selection boxes and click ripples. Supports custom widgets such as GIFs or bubbles as cursors.
+version: 1.0.0
+homepage: https://romanticdeveloper.com
+repository: https://github.com/minhhung2556/romantic_project_flutter_agent_cursors
+
+environment:
+  sdk: ^3.13.0
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
